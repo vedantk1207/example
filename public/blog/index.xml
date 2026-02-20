@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blogs on V</title>
+    <link>http://localhost:1313/blog/</link>
+    <description>Recent content in Blogs on V</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 22 Mar 2024 14:45:30 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Code, Mermaid &amp; Diagrams</title>
+      <link>http://localhost:1313/blog/code/</link>
+      <pubDate>Fri, 22 Mar 2024 14:45:30 +0000</pubDate>
+      <guid>http://localhost:1313/blog/code/</guid>
+      <description>&lt;h2 id=&#34;syntax-highlighting&#34; class=&#34;mt-8 mb-3 text-xl sm:text-2xl text-white&#34;&gt;&#xD;&#xA;    &lt;span class=&#34;relative inline-block&#34;&gt;&#xD;&#xA;      Syntax Highlighting&#xD;&#xA;      &lt;span&#xD;&#xA;        class=&#34;absolute left-0 -bottom-1 h-px w-0 bg-indigo-400&#34;&gt;&lt;/span&gt;&#xD;&#xA;    &lt;/span&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;h3 id=&#34;go&#34; class=&#34;mt-6 mb-2 text-lg sm:text-xl text-white&#34;&gt;&#xD;&#xA;    &lt;span class=&#34;relative inline-block&#34;&gt;&#xD;&#xA;      Go&#xD;&#xA;      &lt;span&#xD;&#xA;        class=&#34;absolute left-0 -bottom-1 h-px w-0 bg-indigo-400&#34;&gt;&lt;/span&gt;&#xD;&#xA;    &lt;/span&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;dgfdsgdfgsdf&lt;/p&gt;&#xA;&lt;p&gt;$x^2$&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
